@@ -17,7 +17,9 @@ find the transformations needed to make it stationary, and choose candidate fore
 ```
 airplane-passengers/
 ├── notebooks/
-│   └── eda.ipynb       # full exploratory analysis
+│   ├── eda.ipynb           # full exploratory analysis (English)
+│   ├── 01_eda.ipynb        # EDA по маршруту лекции: задача → данные → EDA → стационарность → преобразования → гипотеза о модели
+│   └── 02_modeling.ipynb   # baseline → ARIMA → SARIMA → backtesting → диагностика остатков → финальный тест и прогноз
 ├── requirements.txt    # Python dependencies
 └── README.md
 ```
